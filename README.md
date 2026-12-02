@@ -1,3 +1,5 @@
+#WIP
+
 # Inbox agent
 
 A small Claude agent that triages a nonprofit's shared inbox. It reads each email, searches the FAQ, labels the email **Urgent**, **Answered** or **For a person**, and drafts a reply when the FAQ has the answer.
