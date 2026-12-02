@@ -45,7 +45,7 @@ export default function Home() {
       )}
 
       <p className={styles.footer}>
-        Built by <a href="https://zohair-portfolio-eta.vercel.app">Zohair Syed</a>.{" "}
+        Built by <a href="https://www.zohairsyed.com">Zohair Syed</a>.{" "}
         <a href="https://github.com/zo2450/inbox-agent">Source on GitHub</a>
       </p>
     </main>
